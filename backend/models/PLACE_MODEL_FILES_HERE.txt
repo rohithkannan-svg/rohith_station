@@ -1,0 +1,7 @@
+Copy the trained temperature bundle here and rename it:
+madurai_temperature_rf.joblib
+
+The uploaded Colab output showed a temperature model bundle with keys:
+model, features. This backend supports that format.
+
+The AQI model was not included in the Colab upload output. Do not create a fake placeholder model. Add the real AQI model only after inspecting its training script and expected feature list.

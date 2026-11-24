@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: rohith-station-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: MODEL_FEATURE_TIMEZONE
+        value: UTC
+      - key: MADURAI_LATITUDE
+        value: "9.9252"
+      - key: MADURAI_LONGITUDE
+        value: "78.1198"
+      - key: FRONTEND_ORIGINS
+        value: https://rohithstation.vercel.app,http://localhost:5173
+      - key: OPEN_METEO_API_KEY
+        sync: false

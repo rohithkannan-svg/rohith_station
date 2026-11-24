@@ -1,10 +1,10 @@
 
 import React from 'react';
 import { createRoot } from 'react-dom/client';
-import RohithStationDashboard from './RohithStationDashboard.jsx';
+import RohithStationLivePanel from './RohithStationLivePanel.jsx';
 
 createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <RohithStationDashboard />
+    <RohithStationLivePanel />
   </React.StrictMode>
 );
